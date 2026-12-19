@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1266e8">
+<title>SIMLink</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f6fc;font-family:Tahoma,Arial;color:#17243a}
+header{background:#1266e8;color:white;padding:28px 22px 35px;border-radius:0 0 28px 28px}
+h1{margin:0;font-size:30px}
+header p{opacity:.85}
+main{padding:20px;max-width:480px;margin:auto}
+.card{background:white;padding:20px;border-radius:20px;margin-bottom:16px;box-shadow:0 5px 20px #163c7010}
+.status{display:flex;align-items:center;justify-content:space-between}
+.dot{width:10px;height:10px;background:#e6a23c;border-radius:50%;display:inline-block}
+button{border:0;border-radius:13px;padding:15px;width:100%;background:#1266e8;color:white;font-size:16px;font-weight:bold}
+button:active{opacity:.8}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.feature{text-align:center;background:white;border-radius:16px;padding:23px 8px}
+.icon{font-size:27px}
+small{color:#718096}
+footer{text-align:center;padding:20px;color:#8591a5;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+<h1>SIMLink</h1>
+<p>اتصال هوشمند به سیم‌کارت</p>
+</header>
+<main>
+<div class="card">
+<div class="status">
+<strong>گوشی Samsung</strong>
+<span><i class="dot"></i> قطع ارتباط</span>
+</div>
+<p><small>گوشی میزبان سیم‌کارت</small></p>
+<button onclick="alert('سرویس اندروید هنوز راه‌اندازی نشده است')">اتصال به سامسونگ</button>
+</div>
+<div class="features">
+<div class="feature"><div class="icon">📩</div><b>پیامک‌ها</b></div>
+<div class="feature"><div class="icon">📞</div><b>تماس‌ها</b></div>
+<div class="feature"><div class="icon">👤</div><b>مخاطبین</b></div>
+<div class="feature"><div class="icon">⚙️</div><b>تنظیمات</b></div>
+</div>
+<div class="card" style="margin-top:16px">
+<strong>وضعیت سیستم</strong>
+<p><small>در انتظار راه‌اندازی سرویس میزبان اندروید</small></p>
+</div>
+</main>
+<footer>SIMLink v0.1 · Local Connection</footer>
+</body>
+</html>
